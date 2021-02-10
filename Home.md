@@ -13,8 +13,8 @@ After the chosing the name for your result folder the basic instructions will be
 
 ## Describe a Picture
 You will always see one picture at a time and enter your description in the field below the picture. <br>
-In the first level, please limit your descriptions to referring to one of the shown objects. <br>
-The number of shown objects will increase with the levels. From Level 2 on you can describe more than one block at a time and describe blocks e.g. based on their relation to each other, common shape or common colour, numbers of blocks.
+In the first two levels, please limit your descriptions to referring to one of the shown objects. <br>
+The number of shown objects will increase with the levels. From Level 3 on you can describe more than one block at a time and describe blocks e.g. based on their relation to each other, common shape or common colour, numbers of blocks.
 
 Example sentences for the Prototype:
 * *There is a blue rectangle*
