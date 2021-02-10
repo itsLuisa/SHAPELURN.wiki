@@ -25,6 +25,7 @@ Example sentences for the Prototype:
 **Note:** the grammar of the prototype is limited to English syntax. Deviating from the English sentence structures will result in errors. The prototype also works with German sentences if you restrict the descriptions to sentences with the same structure as in English, e.g. *Es gibt ein blaues Dreieck* or *Da ist ein Kreis* (although learning will be more difficult because of case marking). 
 
 ## Providing Feedback
-After klicking Enter the computer will guess which object(s) you described and mark them with a black frame. If the guessed blocks match your description give the computer positive feedback by klicking on the "Yes" button. If it guessed wronlgy, choose the "No" button and the computer will make another guess until making the right one. 
+After klicking Enter the computer will guess which object(s) you described and mark them with a black frame. If the guessed blocks match your description give the computer positive feedback by klicking on the "Yes" button. If it guessed wronlgy, choose the "No" button and the computer will make another guess until making the right one. <br>
+In the case that you accidentally entered a sentence that does not describe the picture you can use the SKIP button to go on with a new picture instead. 
 
 **Note:** it is possible that your description matches more blocks then the ones you intended to describe. For example, if your description is *There is a red triangle and a yellow circle* and the picture displays two red triangles and two yellow circles. If the computer then marks all red triangles and all yellow circles you should accept this guess as correct because it matches your description. 
