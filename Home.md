@@ -1,3 +1,31 @@
 Welcome to the Semantic-Parsing-of-picture-descriptions wiki!
 
 # Instructions
+
+## General 
+Welcome to SHAPELURN!<br>
+In this interactive language learning game, you will teach the computer a language of your choice (see below for restrictions for the current Prototype version).<br>
+You will see pictures displaying simple geometric forms of different colours and shapes. Your task is to describe a part of the picture and the computer has to guess which of the objects of the picture you describe. However, at the beginning the computer doesn't know any words of your language (or any language at all). Therefore, you have to teach it your language by providing feedback such that the computer can learn from you. <br>
+Your goal for this game is that the computer becomes better and better in guessing the correct answer during the progress of the game. 
+
+## Start
+When starting the game (simpl_gui.py) you will be asked to enter a name for your session and the programm will then create a new folder with your chosen name in the source code directory. In this folder the result data from your game will be stored.<br>
+After the chosing the name for your result folder the basic instructions will be presented to you and you can start the actual game with the first picture. 
+
+## Describe a Picture
+You will always see one picture at a time and enter your description in the field below the picture. <br>
+In the first level, please limit your descriptions to referring to one of the shown objects. <br>
+The number of shown objects will increase with the levels. From Level 2 on you can describe more than one block at a time and describe blocks e.g. based on their relation to each other, common shape or common colour, numbers of blocks.
+
+Example sentences for the Prototype:
+* *There is a blue rectangle*
+* *There is a red triangle*
+* *There are two green blocks*
+* *There is a blue rectangle next to a red circle*
+* *There are two circles over a triangle*
+
+**Note**: the grammar of the prototype is limited to English syntax. Deviating from the English sentence structures will result in errors. The prototype also works with German sentences if you restrict the descriptions to sentences with the same structure as in English, e.g. *Es gibt ein blaues Dreieck* or *Da ist ein Kreis* (although learning will be more difficult because of case marking). 
+
+## Providing Feedback
+After klicking Enter the computer will guess which object(s) you described and mark them with a black frame. If the guessed blocks match your description give the computer positive feedback by klicking on the "Yes" button. If it guessed wronlgy, choose the "No" button and the computer will make another guess until making the right one. <br>
+Note: it is possible that your description matches more blocks then the ones you intended to describe. For example, if your description is *There is a red triangle and a yellow circle* and the picture displays two red triangles and two yellow circles. If the computer then marks all red triangles and all yellow circles you should accept this guess as correct because it matches your description. 
