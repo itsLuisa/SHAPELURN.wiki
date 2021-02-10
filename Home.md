@@ -2,8 +2,7 @@ Welcome to the Semantic-Parsing-of-picture-descriptions wiki!
 
 # Instructions
 
-## General 
-Welcome to SHAPELURN!<br>
+## Welcome to SHAPELURN!
 In this interactive language learning game, you will teach the computer a language of your choice (see below for restrictions for the current Prototype version).<br>
 You will see pictures displaying simple geometric forms of different colours and shapes. Your task is to describe a part of the picture and the computer has to guess which of the objects of the picture you describe. However, at the beginning the computer doesn't know any words of your language (or any language at all). Therefore, you have to teach it your language by providing feedback such that the computer can learn from you. <br>
 Your goal for this game is that the computer becomes better and better in guessing the correct answer during the progress of the game. 
