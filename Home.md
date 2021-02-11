@@ -14,13 +14,15 @@ After the chosing the name for your result folder the basic instructions will be
 ## Describe a Picture
 You will always see one picture at a time and enter your description in the field below the picture. <br>
 Please describe the picture in only one sentence and don't use negation. <br>
-In the first two levels, please limit your descriptions to referring to one of the shown objects. <br>
-The number of shown objects will increase with the levels. From Level 3 on you can describe more than one block at a time and describe blocks e.g. based on their relation to each other, common shape or common colour, numbers of blocks.
+In the first level, please describe the picture by referencing only one of the shown objects. <br>
+In Level 2 you can start describing more objects at a time but please restrict the sentences to the same short sentence structures. <br>
+From Level 3 on you can use increase the length and complexity of yourd description and describe blocks e.g. based on their relation to each other, common shape or common colour, numbers of blocks. The number of shown objects will increase with the levels. 
 
 Example sentences for the Prototype:
 * *There is a blue rectangle*
-* *There is a red triangle*
+* *There is a triangle*
 * *There are two green blocks*
+* *There is a trianlge over a yellow circle*
 
 **Note:** the grammar of the prototype is limited to English syntax. Deviating from the English sentence structures will result in errors. The prototype also works with German sentences if you restrict the descriptions to sentences with the same structure as in English, e.g. *Es gibt ein blaues Dreieck* or *Da ist ein Kreis* (although learning will be more difficult because of case marking). 
 
