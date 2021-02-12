@@ -1,5 +1,7 @@
 Welcome to the Semantic-Parsing-of-picture-descriptions wiki!
 
+<div style="float:right;"><img src="https://user-images.githubusercontent.com/36165516/107762120-cf5e8980-6d2c-11eb-97d8-30ea3c3ea5a5.jpg" alt="Logo" height="180" align="right"></img></div>
+
 # Instructions
 
 ## Welcome to SHAPELURN!
