@@ -31,3 +31,14 @@ After klicking Enter the computer will guess which object(s) you described and m
 In the case that you accidentally entered a sentence that does not describe the picture you can use the SKIP button to go on with a new picture instead. 
 
 **Note:** it is possible that your description matches more blocks then the ones you intended to describe. For example, if your description is *There is a red triangle and a yellow circle* and the picture displays two red triangles and two yellow circles. If the computer then marks all red triangles and all yellow circles you should accept this guess as correct because it matches your description. 
+
+## How to Judge Correctness of Guesses: Examples
+
+Correct guess for **There is a blue circle over a yellow circle** 
+![a blue circle over a yellow circle](https://user-images.githubusercontent.com/36165516/107777901-b90ff800-6d43-11eb-8580-a4b048fa829d.png)
+
+Correct guess for **There is a blue circle over one yellow circle**
+![a blue circle over one yellow circle](https://user-images.githubusercontent.com/36165516/107777902-b9a88e80-6d43-11eb-8c38-c05180de04ba.png)
+
+Correct guess for **There is a blue circle over two yellow circles**
+![a blue circle over two yellow circles](https://user-images.githubusercontent.com/36165516/107777903-b9a88e80-6d43-11eb-9cf8-292774a368e5.png)
