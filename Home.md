@@ -34,11 +34,14 @@ In the case that you accidentally entered a sentence that does not describe the 
 
 ## How to Judge Correctness of Guesses: Examples
 
-Correct guess for **There is a blue circle over a yellow circle** 
+Correct guess for *There is a blue circle over a yellow circle*
+
 ![a blue circle over a yellow circle](https://user-images.githubusercontent.com/36165516/107777901-b90ff800-6d43-11eb-8580-a4b048fa829d.png)
 
-Correct guess for **There is a blue circle over one yellow circle**
+Correct guess for *There is a blue circle over one yellow circle*
+
 ![a blue circle over one yellow circle](https://user-images.githubusercontent.com/36165516/107777902-b9a88e80-6d43-11eb-8c38-c05180de04ba.png)
 
-Correct guess for **There is a blue circle over two yellow circles**
+Correct guess for *There is a blue circle over two yellow circles*
+
 ![a blue circle over two yellow circles](https://user-images.githubusercontent.com/36165516/107777903-b9a88e80-6d43-11eb-9cf8-292774a368e5.png)
