@@ -19,6 +19,7 @@ Please describe the picture in only one sentence and don't use negation. <br>
 In the first level, please describe the picture by referencing only one of the shown objects. <br>
 In Level 2 you can start describing more objects at a time but please restrict the sentences to the same short sentence structures. <br>
 From Level 3 on you can use increase the length and complexity of yourd description and describe blocks e.g. based on their relation to each other, common shape or common colour, numbers of blocks. The number of shown objects will increase with the levels. 
+**Note:** How sure the model is about certain rules after the first two levels depends on the specific pictures and descriptions in the first two levels. Therefore, it is possible that longer sentences in level 3 still lead to a long parsing time at the beginning. 
 
 Example sentences for the Prototype:
 * *There is a blue rectangle*
@@ -26,7 +27,7 @@ Example sentences for the Prototype:
 * *There are two green blocks*
 * *There is a trianlge over a yellow circle*
 
-**Note:** the grammar of the prototype is limited to English syntax. Deviating from the English sentence structures will result in errors. The prototype also works with German sentences if you restrict the descriptions to sentences with the same structure as in English, e.g. *Es gibt ein blaues Dreieck* or *Da ist ein Kreis* (although learning will be more difficult because of case marking). 
+**Note:** the grammar of the prototype is limited to English syntax. Deviating from the English sentence structures will result in errors. The prototype also works with German sentences if you restrict the descriptions to sentences with the same structure as in English, e.g. *Es gibt ein blaues Dreieck* or *Da ist ein Kreis*. 
 
 ## Providing Feedback
 After klicking Enter the computer will guess which object(s) you described and mark them with a black frame. If the guessed blocks match your description give the computer positive feedback by klicking on the "Yes" button. If it guessed wronlgy, choose the "No" button and the computer will make another guess until making the right one. <br>
