@@ -10,7 +10,7 @@ You will see pictures displaying simple geometric forms of different colours and
 Your goal for this game is that the computer becomes better and better in guessing the correct answer during the progress of the game. 
 
 ## Start
-When starting the game (gui_simple.py) you will be asked to enter a name for your session and the programm will then create a new folder with your chosen name in the source code directory. In this folder the result data from your game will be stored.<br>
+When starting the game (gui_simple.py) you will be asked to enter a name for your session and the program will then create a new folder with your chosen name in the source code directory. In this folder the result data from your game will be stored.<br>
 After the chosing the name for your result folder the basic instructions will be presented to you and you can start the actual game with the first picture. 
 
 ## Describe a Picture
@@ -18,14 +18,14 @@ You will always see one picture at a time and enter your description in the fiel
 Please describe the picture in only one sentence and don't use negation. <br>
 In the first level, please describe the picture by referencing only one of the shown objects. <br>
 In Level 2 you can start describing more objects at a time but please restrict the sentences to the same short sentence structures. <br>
-From Level 3 on you can use increase the length and complexity of yourd description and describe blocks e.g. based on their relation to each other, common shape or common colour, numbers of blocks. The number of shown objects will increase with the levels. <br>
+From Level 3 on you can use increase the length and complexity of your description and describe blocks e.g. based on their relation to each other, common shape or common colour, numbers of blocks. The number of shown objects will increase with the levels. <br>
 **Note:** How sure the model is about certain rules after the first two levels depends on the specific pictures and descriptions in the first two levels. Therefore, it is possible that longer sentences in level 3 still lead to a long parsing time at the beginning. 
 
 Example sentences for the Prototype:
 * *There is a blue rectangle*
 * *There is a triangle*
 * *There are two green blocks*
-* *There is a trianlge over a yellow circle*
+* *There is a triangle over a yellow circle*
 
 Our model is also able to parse conjunction and disjunction on the sentence level. However, descriptions such as those below will lead to longer parsing times in the game:<br>
 * *There is a yellow square and there is a blue rectangle*
@@ -34,7 +34,7 @@ Our model is also able to parse conjunction and disjunction on the sentence leve
 **Note:** the grammar of the prototype is limited to English syntax. Deviating from the English sentence structures will result in errors. The prototype also works with German sentences if you restrict the descriptions to sentences with the same structure as in English, e.g. *Es gibt ein blaues Dreieck* or *Da ist ein Kreis*. 
 
 ## Providing Feedback
-After klicking Enter the computer will guess which object(s) you described and mark them with a black frame. If the guessed blocks match your description give the computer positive feedback by klicking on the "Yes" button. If it guessed wronlgy, choose the "No" button and the computer will make another guess until making the right one. <br>
+After clicking Enter the computer will guess which object(s) you described and mark them with a black frame. If the guessed blocks match your description give the computer positive feedback by clicking on the "Yes" button. If it guessed wrongly, choose the "No" button and the computer will make another guess until making the right one. <br>
 In the case that you accidentally entered a sentence that does not describe the picture you can use the SKIP button to go on with a new picture instead. 
 
 **Note:** it is possible that your description matches more blocks then the ones you intended to describe. For example, if your description is *There is a red triangle and a yellow circle* and the picture displays two red triangles and two yellow circles. If the computer then marks all red triangles and all yellow circles you should accept this guess as correct because it matches your description. 
