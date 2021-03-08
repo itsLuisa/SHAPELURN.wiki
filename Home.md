@@ -40,7 +40,7 @@ Example sentences:
 After entering your description and clicking **Enter** the computer will guess which block(s) you described most likely given what it has learnt so far and mark them with a black frame. If the guessed blocks match your description give the computer positive feedback by clicking on the **YES** button. If it guessed wrongly, choose the **NEXT** button and the computer will make another guess until making the right one. If you like to see the previous guess again, you can click **BACK**<br>
 In the case that you accidentally entered a sentence that does not describe the picture you can use the **SKIP** button to go on with a new picture instead. 
 
-<img src="https://user-images.githubusercontent.com/36165516/110328965-492c1f00-801c-11eb-9af1-f0e1117f1669.PNG" alt="Providing Feedback" width="450"/
+<img src="https://user-images.githubusercontent.com/36165516/110328965-492c1f00-801c-11eb-9af1-f0e1117f1669.PNG" alt="Providing Feedback" width="450"/>
 
 
 **Note:** it is possible that your description matches more blocks then the ones you intended to describe. For example, if your description is *There is a red triangle and a yellow circle* and the picture displays two red triangles and two yellow circles. If the computer then marks all red triangles and all yellow circles you should accept this guess as correct because it matches your description. 
