@@ -11,7 +11,7 @@ Your goal for this game is that the computer becomes better and better in guessi
 
 ## Start
 When starting the game (gui_simple.py) you will be asked to enter a name for your session and the program will then create a new folder with your chosen name in the source code directory. In this folder the result data from your game will be stored.<br>
-After the chosing the name for your result folder the basic instructions will be presented to you and you can start the actual game with the first picture. 
+After choosing the name for your result folder the basic instructions will be presented to you and you can start the actual game with the first picture. 
 
 ## Describe a Picture
 You will always see one picture at a time and enter your description in the field below the picture. <br>
