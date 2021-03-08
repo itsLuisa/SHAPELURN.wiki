@@ -16,26 +16,32 @@ After choosing the name for your result folder the basic instructions will be pr
 ## Describe a Picture
 You will always see one picture at a time and enter your description in the field below the picture. <br>
 Please describe the picture in only one sentence and don't use negation. <br>
-In the first level, please describe the picture by referencing only one of the shown objects. <br>
-In Level 2 you can start describing more objects at a time but please restrict the sentences to the same short sentence structures. <br>
-From Level 3 on you can use increase the length and complexity of your description and describe blocks e.g. based on their relation to each other, common shape or common colour, numbers of blocks. The number of shown objects will increase with the levels. <br>
-**Note:** How sure the model is about certain rules after the first two levels depends on the specific pictures and descriptions in the first two levels. Therefore, it is possible that longer sentences in level 3 still lead to a long parsing time at the beginning. 
+In the first level, please describe the picture only in a very short sentence mentioning only the shape of an object or the number of objects (of the same shape) <br>
+In Level 2 you can extend your description by referring to the color of the blocks. <br>
+In Level 3 on you can (and should) increase the length and complexity of your descriptions and describe blocks based on their relation to each other and using conjunction. The number of shown objects will increase with the levels. <br>
+In the last Level 4, you can freely choose how to describe the pictures based on number of objects, shapes, colours, relative positions and conjunctions
 
-Example sentences for the Prototype:
-* *There is a blue rectangle*
+<img src="https://user-images.githubusercontent.com/36165516/110328959-48938880-801c-11eb-849a-ffe0894c30a2.PNG" alt="entering a description" width="450"/>
+
+**Note:** As the computer does not know anything about language at the beginning it will sometimes need some time to process your description. Please be patient, it is still learning :)
+
+Example sentences:
 * *There is a triangle*
+* *There is a blue rectangle*
 * *There are two green blocks*
 * *There is a triangle over a yellow circle*
-
-Our model is also able to parse conjunction and disjunction on the sentence level. However, descriptions such as those below will lead to longer parsing times in the game:<br>
+* *There is a green circle next to a triangle*
 * *There is a yellow square and there is a blue rectangle*
-* *There is a red circle or there are two green forms*
+* *There is a red circle and two green forms*
 
-**Note:** the grammar of the prototype is limited to English syntax. Deviating from the English sentence structures will result in errors. The prototype also works with German sentences if you restrict the descriptions to sentences with the same structure as in English, e.g. *Es gibt ein blaues Dreieck* or *Da ist ein Kreis*. 
+**Note:** Although all example sentences here are given in English in order to illustrate what kind of descriptions the model is able to handle, you can in principle teach it any language you like. However, please don't change the language within one game.  
 
 ## Providing Feedback
-After clicking Enter the computer will guess which object(s) you described and mark them with a black frame. If the guessed blocks match your description give the computer positive feedback by clicking on the "Yes" button. If it guessed wrongly, choose the "No" button and the computer will make another guess until making the right one. <br>
-In the case that you accidentally entered a sentence that does not describe the picture you can use the SKIP button to go on with a new picture instead. 
+After entering your description and clicking **Enter** the computer will guess which block(s) you described most likely given what it has learnt so far and mark them with a black frame. If the guessed blocks match your description give the computer positive feedback by clicking on the **YES** button. If it guessed wrongly, choose the **NEXT** button and the computer will make another guess until making the right one. If you like to see the previous guess again, you can click **BACK**<br>
+In the case that you accidentally entered a sentence that does not describe the picture you can use the **SKIP** button to go on with a new picture instead. 
+
+<img src="https://user-images.githubusercontent.com/36165516/110328965-492c1f00-801c-11eb-9af1-f0e1117f1669.PNG" alt="Providing Feedback" width="450"/
+
 
 **Note:** it is possible that your description matches more blocks then the ones you intended to describe. For example, if your description is *There is a red triangle and a yellow circle* and the picture displays two red triangles and two yellow circles. If the computer then marks all red triangles and all yellow circles you should accept this guess as correct because it matches your description. 
 
