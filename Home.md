@@ -23,7 +23,7 @@ In the last Level 4, you can freely choose how to describe the pictures based on
 
 <img src="https://user-images.githubusercontent.com/36165516/110328959-48938880-801c-11eb-849a-ffe0894c30a2.PNG" alt="entering a description" width="450"/>
 
-**Note:** As the computer does not know anything about language at the beginning it will sometimes need some time to process your description. Please be patient, it is still learning :)
+**Note:** As the computer knows nothing about language at the beginning it will sometimes need some time to process your description. Please be patient, it is still learning :)
 
 Example sentences:
 * *There is a triangle*
