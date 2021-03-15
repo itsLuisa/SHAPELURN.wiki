@@ -21,7 +21,7 @@ In Level 2 you can extend your description by referring to the color of the bloc
 In Level 3 on you can (and should) increase the length and complexity of your descriptions and describe blocks based on their relation to each other and using conjunction. The number of shown objects will increase with the levels. <br>
 In the last Level 4, you can freely choose how to describe the pictures based on number of objects, shapes, colours, relative positions and conjunctions.
 
-<img src="https://user-images.githubusercontent.com/36165516/111157696-7ab26680-8597-11eb-9b7e-10cf44e544b3.PNG" alt="entering a description" width="450"/>
+<img src="https://user-images.githubusercontent.com/36165516/111157696-7ab26680-8597-11eb-9b7e-10cf44e544b3.PNG" alt="entering a description" width="400"/>
 
 **Note:** As the computer knows nothing about language at the beginning it will sometimes need some time to process your description. Please be patient, it is still learning :)
 
@@ -40,7 +40,7 @@ Example descriptions:
 After entering your description and clicking **Enter** the computer will guess which block(s) you described most likely given what it has learnt so far and mark them with a black frame. If the guessed blocks match your description give the computer positive feedback by clicking on the **YES** button. If it guessed wrongly, choose the **NEXT** button and the computer will make another guess until making the right one. If you like to see the previous guess again, you can click **BACK**<br>
 In the case that you accidentally entered a sentence that does not describe the picture you can use the **SKIP** button to go on with a new picture instead. 
 
-<img src="https://user-images.githubusercontent.com/36165516/111157698-7b4afd00-8597-11eb-9450-d0a26a77e5fd.PNG" alt="Providing Feedback" width="450"/>
+<img src="https://user-images.githubusercontent.com/36165516/111157698-7b4afd00-8597-11eb-9450-d0a26a77e5fd.PNG" alt="Providing Feedback" width="400"/>
 
 
 **Note:** it is possible that your description matches more blocks then the ones you intended to describe. For example, if your description is *a red triangle and a yellow circle* and the picture displays two red triangles and two yellow circles. If the computer then marks all red triangles and all yellow circles you should accept this guess as correct because it matches your description. 
