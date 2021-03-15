@@ -21,7 +21,7 @@ In Level 2 you can extend your description by referring to the color of the bloc
 In Level 3 on you can (and should) increase the length and complexity of your descriptions and describe blocks based on their relation to each other and using conjunction. The number of shown objects will increase with the levels. <br>
 In the last Level 4, you can freely choose how to describe the pictures based on number of objects, shapes, colours, relative positions and conjunctions.
 
-<img src="https://user-images.githubusercontent.com/36165516/110328959-48938880-801c-11eb-849a-ffe0894c30a2.PNG" alt="entering a description" width="450"/>
+<img src="https://user-images.githubusercontent.com/36165516/111157696-7ab26680-8597-11eb-9b7e-10cf44e544b3.PNG" alt="entering a description" width="450"/>
 
 **Note:** As the computer knows nothing about language at the beginning it will sometimes need some time to process your description. Please be patient, it is still learning :)
 
