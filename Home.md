@@ -14,11 +14,11 @@ When starting the game (gui_simple.py) you will be asked to enter a name for you
 After choosing the name for your result folder the basic instructions will be presented to you and you can start the actual game with the first picture. 
 
 ## Describe a Picture
-You will always see one picture at a time and enter your description in the field below the picture. <br>
+You will always see one picture at a time, with an increasing number of objects, and enter your description in the field below the picture. <br>
 Please describe the picture in only one sentence and don't use negation. <br>
-In the first level, please describe the picture only in a very short sentence mentioning only the shape of an object or the total number of objects / number of objects of the same shape <br>
+In the first level, please describe the picture only in a very short sentence mentioning only the shape of an object or the total number of objects / number of objects of the same shape. <br>
 In Level 2 you can extend your description by referring to the color of the blocks. <br>
-In Level 3 on you can (and should) increase the length and complexity of your descriptions and describe blocks based on their relation to each other and using conjunction. The number of shown objects will increase with the levels. <br>
+In Level 3 on you can (and should) increase the length and complexity of your descriptions and describe blocks based on their relation to each other and using conjunction but without colors. <br>
 In the last Level 4, you can freely choose how to describe the pictures based on number of objects, shapes, colours, relative positions and conjunctions.
 
 <img src="https://user-images.githubusercontent.com/36165516/111157696-7ab26680-8597-11eb-9b7e-10cf44e544b3.PNG" alt="entering a description" width="400"/>
@@ -29,7 +29,7 @@ Example descriptions:
 * *a triangle*
 * *a blue rectangle*
 * *two green blocks*
-* *a triangle over a yellow circle*
+* *a triangle over a circle*
 * *a green circle next to a triangle*
 * *a yellow square and a blue rectangle*
 * *a red circle to the right of two green forms*
