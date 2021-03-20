@@ -10,7 +10,7 @@ You will see pictures displaying simple geometric forms of different colours and
 Your goal for this game is that the computer becomes better and better in guessing the correct answer during the progress of the game. 
 
 ## Start
-When starting the game (gui_simple.py) you will be asked to enter a name for your session and the program will then create a new folder with your chosen name in the source code directory. In this folder the result data from your game will be stored.<br>
+When starting the game (= running gui_simple_floating.py) you will be asked to enter a name for your session and the program will then create a new folder with your chosen name in the source code directory. In this folder the result data from your game will be stored.<br>
 After choosing the name for your result folder the basic instructions will be presented to you and you can start the actual game with the first picture. 
 
 ## Describe a Picture
