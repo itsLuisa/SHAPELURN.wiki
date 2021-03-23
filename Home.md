@@ -30,7 +30,7 @@ Example descriptions:
 * *a blue rectangle*
 * *two green blocks*
 * *a triangle over a circle*
-* *a green circle next to a triangle*
+* *a green circle under a triangle*
 * *a yellow square and a blue rectangle*
 * *a red circle to the right of two green forms*
 
